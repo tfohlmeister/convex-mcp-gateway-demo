@@ -6,3 +6,8 @@ allowBuilds:
 # every third-party dependency.
 minimumReleaseAgeExclude:
   - convex-mcp-gateway
+# convex@1.51.1 pins ws@8.21.0, which is vulnerable to GHSA-37g9-w4hg-h9qr
+# (fixed in >=8.23.0). Scoped to the vulnerable 8.x range so it becomes a
+# no-op once upstream convex updates its pin.
+overrides:
+  ws@>=8.0.0 <8.23.0: ^8.23.0
