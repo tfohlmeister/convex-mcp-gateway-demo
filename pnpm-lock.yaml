@@ -162,19 +162,16 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  ws@>=8.0.0 <8.23.0: ^8.23.0
-
 importers:
 
   .:
     dependencies:
       convex:
-        specifier: ^1.51.1
-        version: 1.51.1(react@19.3.1)
+        specifier: ^1.51.2
+        version: 1.51.2(react@19.3.1)
       convex-mcp-gateway:
         specifier: ^2.1.0
-        version: 2.1.1(convex@1.51.1(react@19.3.1))
+        version: 2.1.1(convex@1.51.2(react@19.3.1))
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -196,7 +193,7 @@ importers:
         version: 6.3.1(vite@8.4.1(esbuild@0.27.0))
       convex-test:
         specifier: ^0.0.76
-        version: 0.0.76(convex@1.51.1(react@19.3.1))
+        version: 0.0.76(convex@1.51.2(react@19.3.1))
       typescript:
         specifier: ~7.0.2
         version: 7.0.2
@@ -675,8 +672,8 @@ packages:
     peerDependencies:
       convex: ^1.46.0
 
-  convex@1.51.1:
-    resolution: {integrity: sha512-LAtNLHcSmLJrzIGi+NieEqeDrRv5APTeNFaNsp7PVY98LM4e5VDZer8JRoGe0mXCcg2oAVOUTsP4QjivKkOiow==}
+  convex@1.51.2:
+    resolution: {integrity: sha512-FHTW+yxQ8NLTMmEup04gx1tQ+RXizHGmXETTT4w5zSAbrYixBIb3mw7rEFokTQSE/xp9JJbzNjJaAisGC9oxNw==}
     engines: {node: '>=22.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -1226,15 +1223,15 @@ snapshots:
 
   chai@6.3.0: {}
 
-  convex-mcp-gateway@2.1.1(convex@1.51.1(react@19.3.1)):
+  convex-mcp-gateway@2.1.1(convex@1.51.2(react@19.3.1)):
     dependencies:
-      convex: 1.51.1(react@19.3.1)
+      convex: 1.51.2(react@19.3.1)
 
-  convex-test@0.0.76(convex@1.51.1(react@19.3.1)):
+  convex-test@0.0.76(convex@1.51.2(react@19.3.1)):
     dependencies:
-      convex: 1.51.1(react@19.3.1)
+      convex: 1.51.2(react@19.3.1)
 
-  convex@1.51.1(react@19.3.1):
+  convex@1.51.2(react@19.3.1):
     dependencies:
       esbuild: 0.27.0
       prettier: 3.8.3

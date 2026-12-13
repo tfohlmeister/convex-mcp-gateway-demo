@@ -2,7 +2,7 @@ version: 2
 updates:
   # npm: get a PR when convex-mcp-gateway publishes a new version so
   # the demo stays in lockstep. CI on the PR exercises the install +
-  # codegen + typecheck path, surfacing breaking changes immediately.
+  # typecheck + test + build path, surfacing breaking changes immediately.
   - package-ecosystem: npm
     directory: "/"
     schedule:
