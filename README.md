@@ -309,7 +309,11 @@ pnpm dev                  # http://localhost:5173, UI runs against local
 ```
 
 `pnpm local:start` keeps running; open a second terminal for the
-other commands. Stop with `Ctrl-C`.
+other commands. Stop with `Ctrl-C`. Note that `convex` 1.51.2+ also
+adds a Convex docs pointer to `AGENTS.md` and `CLAUDE.md` on local
+`pnpm convex:dev` / `pnpm convex:codegen` runs; disable with
+`pnpm exec convex ai-files disable` if you want to keep the working tree
+clean.
 
 No registration command: the tool and resource catalogs are declarative
 and reconcile themselves on the first MCP `initialize`.
