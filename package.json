@@ -26,8 +26,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "convex": "^1.51.2",
-    "convex-mcp-gateway": "^2.1.0",
+    "convex": "^1.52.0",
+    "convex-mcp-gateway": "^2.1.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
